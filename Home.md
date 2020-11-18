@@ -11,4 +11,4 @@ https://cdn.discordapp.com/attachments/523317991379697665/773522259201228801/ima
 https://cdn.discordapp.com/attachments/523317991379697665/773522259502825482/image2.jpg
 
 
-[!mynd]https://github.com/tryggvi321/inksa-case-tryggvi/blob/main/drawing-1.svg
+https://github.com/tryggvi321/inksa-case-tryggvi/blob/main/drawing-1.svg
