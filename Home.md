@@ -12,3 +12,6 @@ https://cdn.discordapp.com/attachments/523317991379697665/773522259502825482/ima
 
 
 https://github.com/tryggvi321/inksa-case-tryggvi/blob/main/drawing-1.svg
+
+https://cdn.discordapp.com/attachments/523317991379697665/781800001482784798/image0.jpg
+https://cdn.discordapp.com/attachments/523317991379697665/781800001813872650/image1.jpg
